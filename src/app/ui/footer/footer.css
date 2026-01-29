@@ -1,0 +1,25 @@
+.footer-bottom {
+  background-color: #0b1b4b; 
+  color: #ffffff;
+  text-align: center;
+  padding: 20px 15px;
+  font-size: 14px;
+  border-top: 1px solid rgba(255, 255, 255, 0.1);
+}
+
+.footer-bottom p {
+  margin: 0;
+  line-height: 1.6;
+}
+
+.footer-bottom a {
+  color: #b8c6ff; 
+  text-decoration: none;
+  margin: 0 6px;
+  transition: color 0.3s ease;
+}
+
+.footer-bottom a:hover {
+  color: #ffffff;
+  text-decoration: underline;
+}

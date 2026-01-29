@@ -1,0 +1,55 @@
+        .carousel-inner img {
+  height: 600px;
+  object-fit: cover;
+    }
+.site-footer {
+  background-color: #0b1b4b;
+  color: white;
+  text-align: center;
+  padding: 25px 15px;
+  font-family: Arial, sans-serif;
+}
+
+.site-footer p {
+  margin: 8px 0;
+  font-size: 14px;
+}
+
+.site-footer hr {
+  border: 0;
+  border-top: 1px solid rgba(255,255,255,0.3);
+  margin: 15px auto;
+  max-width: 800px;
+}
+
+.site-footer a {
+  color: white;
+  text-decoration: none;
+}
+
+.site-footer a:hover {
+  text-decoration: underline;
+}
+.mission-section {
+  padding: 80px 0;
+  background-color: #ffffff;
+}
+
+.mission-title {
+  color: #1f3c88;
+  font-weight: 600;
+  font-size: 2.2rem;
+}
+
+.mission-text {
+  font-size: 1.05rem;
+  line-height: 1.7;
+  color: #333;
+  max-width: 520px;
+}
+
+.mission-img {
+  max-width: 100%;
+  border-radius: 12px;
+  box-shadow: 0 10px 30px rgba(0,0,0,0.15);
+}
